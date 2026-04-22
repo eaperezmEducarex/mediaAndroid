@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "525487530062",
+    "project_id": "ejercicio-android-23eec",
+    "storage_bucket": "ejercicio-android-23eec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:525487530062:android:4db7378023f1443aed631f",
+        "android_client_info": {
+          "package_name": "com.example.moviesandseries"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "525487530062-uatnp2pcsvol3bh3kfrqmsv5pn88hb6e.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEifvIklaN06Tu28t19bCi4mwzYZ20HDk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "525487530062-uatnp2pcsvol3bh3kfrqmsv5pn88hb6e.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

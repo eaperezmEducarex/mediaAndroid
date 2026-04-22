@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/exploreFragment">
+
+    <action
+        android:id="@+id/action_global_to_detailFragment"
+        app:destination="@id/detailFragment"
+        app:enterAnim="@anim/nav_default_enter_anim"
+        app:exitAnim="@anim/nav_default_exit_anim"
+        app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+        app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+
+    <action
+        android:id="@+id/action_global_settingsFragment"
+        app:destination="@id/settingsFragment"
+        app:enterAnim="@anim/nav_default_enter_anim"
+        app:exitAnim="@anim/nav_default_exit_anim"
+        app:popEnterAnim="@anim/nav_default_pop_enter_anim"
+        app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+
+    <fragment
+        android:id="@+id/exploreFragment"
+        android:name="com.example.moviesandseries.ui.cards.ExploreFragment"
+        android:label="Explorar"
+        tools:layout="@layout/fragment_explore">
+
+        <action
+            android:id="@+id/action_exploreFragment_to_addMediaFollow"
+            app:destination="@id/addMediaFollow" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/watchlistFragment"
+        android:name="com.example.moviesandseries.ui.cards.WatchlistFragment"
+        android:label="Pendientes"
+        tools:layout="@layout/fragment_watchlist" />
+
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="com.example.moviesandseries.ui.detalles.DetailFragment"
+        android:label="Detalles"
+        tools:layout="@layout/fragment_detail">
+        <argument android:name="mediaId" app:argType="integer" />
+        <argument android:name="mediaType" app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.moviesandseries.ui.cards.SettingsFragment"
+        android:label="Ajustes"
+        tools:layout="@layout/fragment_settings" />
+
+    <fragment
+        android:id="@+id/followsFragment"
+        android:name="com.example.moviesandseries.ui.cards.FollowsFragment"
+        android:label="Seguimiento"
+        tools:layout="@layout/fragment_follows">
+
+        <action
+            android:id="@+id/action_followsFragment_to_addMediaFollow"
+            app:destination="@id/addMediaFollow" />
+
+        <action
+            android:id="@+id/action_followsFragment_to_detailSecondFragment"
+            app:destination="@id/detailSecondFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addMediaFollow"
+        android:name="com.example.moviesandseries.ui.cards.AddMediaFollow"
+        android:label="Añadir Seguimiento"
+        tools:layout="@layout/fragment_add_media" />
+
+    <fragment
+        android:id="@+id/detailSecondFragment"
+        android:name="com.example.moviesandseries.ui.detalles.DetailSecondFragment"
+        android:label="Detalle Guardado"
+        tools:layout="@layout/fragment_detail_second">
+        <argument android:name="dbId" app:argType="integer"/>
+    </fragment>
+
+</navigation>
